@@ -1,1 +1,1 @@
-# fastgo
+console.log('FastGo');
